@@ -1,0 +1,23 @@
+inputlist=input1.split()
+inputlist
+countlist=[]
+countdict={}
+for item in inputlist:
+    if item in countdict:
+        countdict[item]=countdict[item]+1
+    else:
+        countdict[item]=1
+        
+countdict
+for key,value in countdict:
+    print(key, value)
+    
+for key,value in countdict.items():
+    print(key, value)
+    
+for key,value in countdict.items():
+    if value>5: 
+        print(key, value)
+        
+320*548*405
+
