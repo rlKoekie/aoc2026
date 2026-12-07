@@ -53,6 +53,7 @@ gridsize = 41
 # we need to find our current coords for 1, 2 and 3
 for x in range(gridsize):
 	for y in range(gridsize):
+		# the transformations in the next 2 lines make sense if you read the comments below
 		if grid[gridsize -1 - x][gridsize -1 - y] < 4 or grid[gridsize -1 - x][gridsize -1 - y] == 2026:
 			print(grid[gridsize -1 - x][gridsize -1 - y], x+20, y+26)
 
